@@ -1,0 +1,117 @@
+/* iPad-Starttag Klasse 5 – FBG Schwerte */
+:root{
+  --bg:#f6f8fb;--ink:#14161c;--mute:#5a6170;--card:#fff;--line:#e2e6ee;
+  --c:#2f6df6;--c2:#e9f0ff;--ok:#11a36a;--okbg:#e4f7ee;--bad:#d64545;--badbg:#fde9e9;
+  --r:20px;
+}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.1;letter-spacing:-.01em;margin:0 0 .4em}
+h1{font-size:clamp(32px,5vw,52px)}
+h2{font-size:clamp(24px,3.2vw,32px);margin-top:1.4em}
+h3{font-size:22px}
+a{color:var(--c)}
+img{max-width:100%}
+.wrap{max-width:980px;margin:0 auto;padding:0 max(16px,4vw)}
+header.top{background:var(--c);color:#fff;padding:14px 0 28px;border-radius:0 0 32px 32px}
+header.top a{color:#fff}
+.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:15px;margin-bottom:18px}
+.bar .home{font-weight:700;text-decoration:none;background:rgba(255,255,255,.18);padding:8px 14px;border-radius:99px}
+.bar .stars{margin-left:auto;background:rgba(255,255,255,.18);padding:8px 14px;border-radius:99px;font-weight:700}
+.hero{display:flex;gap:18px;align-items:center}
+.hero .icon{font-size:64px;line-height:1;flex:none;background:rgba(255,255,255,.18);border-radius:24px;padding:14px}
+.hero p{margin:0;font-size:19px;opacity:.95}
+main{padding:10px 0 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;margin:18px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.goal{background:var(--c2);border:0}
+.goal ul{margin:6px 0 0;padding-left:22px}
+.tip{background:#fff8e1;border-radius:14px;padding:12px 16px;margin:12px 0}
+.warn{background:var(--badbg);border-radius:14px;padding:12px 16px;margin:12px 0}
+.tip::before{content:"💡 ";}.warn::before{content:"⚠️ ";}
+/* Aufgaben mit Haken */
+.tasks{list-style:none;padding:0;margin:10px 0;display:grid;gap:10px}
+.tasks li{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px 16px;cursor:pointer;transition:.15s}
+.tasks li.done{border-color:var(--ok);background:var(--okbg)}
+.tasks input{appearance:none;-webkit-appearance:none;flex:none;width:32px;height:32px;border:3px solid var(--line);border-radius:10px;margin:0;background:#fff;display:grid;place-items:center;cursor:pointer}
+.tasks input:checked{background:var(--ok);border-color:var(--ok)}
+.tasks input:checked::after{content:"✓";color:#fff;font-weight:800;font-size:20px}
+.tasks li>span>b{display:block}
+.tasks .how{color:var(--mute);font-size:16px;display:block;margin-top:2px}
+/* Profi */
+details.profi{border:2px dashed #f0b429;border-radius:var(--r);padding:0 20px;margin:18px 0;background:#fffbea}
+details.profi summary{cursor:pointer;font-weight:700;font-family:"Space Grotesk";font-size:21px;padding:16px 0;list-style:none}
+details.profi summary::before{content:"⭐ ";}
+details.profi[open]{padding-bottom:14px}
+/* Gesten-Karten */
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.g{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.g .e{font-size:40px;line-height:1}
+.g h3{margin:8px 0 4px;font-size:20px}
+.g p{margin:0;color:var(--mute);font-size:16px}
+/* Quiz */
+.quiz{background:var(--card);border:3px solid var(--c);border-radius:24px;padding:22px;margin:26px 0}
+.quiz .qhead{display:flex;justify-content:space-between;gap:10px;align-items:center;font-weight:700;color:var(--c)}
+.quiz .prog{height:10px;background:var(--c2);border-radius:99px;margin:10px 0 18px;overflow:hidden}
+.quiz .prog i{display:block;height:100%;background:var(--c);width:0;transition:width .3s}
+.quiz .q{font-size:21px;font-weight:600;margin-bottom:14px}
+.quiz .ans{display:grid;gap:10px}
+.quiz button.a{font:inherit;text-align:left;background:#fff;border:2px solid var(--line);border-radius:14px;padding:14px 16px;cursor:pointer;color:var(--ink)}
+.quiz button.a:hover{border-color:var(--c)}
+.quiz button.a.right{background:var(--okbg);border-color:var(--ok)}
+.quiz button.a.wrong{background:var(--badbg);border-color:var(--bad)}
+.quiz .why{margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--bg)}
+.btn{font:inherit;font-weight:700;background:var(--c);color:#fff;border:0;border-radius:14px;padding:14px 22px;cursor:pointer;margin-top:14px;text-decoration:none;display:inline-block}
+.btn.ghost{background:transparent;color:var(--c);border:2px solid var(--c)}
+.result{text-align:center}
+.result .big{font-size:64px}
+.code{display:inline-block;font-family:"Space Grotesk",monospace;font-size:30px;font-weight:700;letter-spacing:.08em;background:var(--okbg);color:var(--ok);border:3px dashed var(--ok);border-radius:16px;padding:10px 22px;margin:10px 0}
+/* Missionen auf Startseite */
+.missions{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}
+.m{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:22px;padding:20px;position:relative}
+.m:hover{border-color:var(--mc)}
+.m .e{font-size:44px;width:72px;height:72px;display:grid;place-items:center;border-radius:20px;background:var(--mb)}
+.m .n{font-size:14px;font-weight:700;color:var(--mc);text-transform:uppercase;letter-spacing:.06em}
+.m h3{margin:0}
+.m p{margin:0;color:var(--mute);font-size:16px}
+.m .badge{position:absolute;top:16px;right:16px;font-size:14px;font-weight:700;background:var(--okbg);color:var(--ok);padding:4px 10px;border-radius:99px;display:none}
+.m.got .badge{display:block}
+.m.got{border-color:var(--ok)}
+.next{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:30px}
+footer{color:var(--mute);font-size:14px;padding:30px 0;border-top:1px solid var(--line)}
+footer img{height:40px;display:block;margin-bottom:6px}
+.cfg{background:#fff3c4;border-radius:6px;padding:0 4px}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-left:52px;margin:14px 0;min-height:38px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:38px;height:38px;border-radius:50%;background:var(--c);color:#fff;font-weight:700;display:grid;place-items:center}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--c2)}
+@media print{header.top{border-radius:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}.noprint{display:none!important}.card{break-inside:avoid}body{font-size:13px;background:#fff}}
+/* Gesten-Trainer */
+.trainer{background:var(--card);border:3px solid var(--c);border-radius:24px;padding:18px;margin:18px 0}
+.trainer .top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.trainer h3{margin:0}
+.trainer .prog{height:10px;background:var(--c2);border-radius:99px;margin:10px 0;overflow:hidden}
+.trainer .prog i{display:block;height:100%;background:var(--c);width:0;transition:width .3s}
+#pad{position:relative;height:min(60vh,420px);border-radius:18px;background:var(--c2);touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;overflow:hidden;transition:background .2s}
+#pad.flash{background:var(--okbg)}
+#gt-stage{position:absolute;inset:0}
+#gt-stage .obj{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:90px;line-height:1;pointer-events:none;transition:opacity .3s}
+#gt-stage .obj.yay{opacity:0}
+#gt-stage .basket{position:absolute;right:10%;top:50%;transform:translate(0,-50%);font-size:110px;pointer-events:none}
+#gt-stage .ring{position:absolute;left:20%;right:20%;bottom:14%;height:16px;background:#fff;border-radius:99px;overflow:hidden}
+#gt-stage .ring i{display:block;height:100%;width:0;background:var(--ok)}
+#gt-info{min-height:2.8em;margin:6px 0 10px}
+.timer{font-weight:700;font-family:"Space Grotesk";font-size:22px}
+/* Führerschein */
+.license{background:linear-gradient(135deg,#fff7e6,#ffe0b2);border:3px solid #f08c00;border-radius:24px;padding:24px;margin:20px 0}
+.license h2{margin-top:0}
+.license .who{font-size:28px;font-family:"Space Grotesk";font-weight:700}
+.stamps{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:16px 0}
+.stamp{border:2px dashed #c9b28d;border-radius:16px;padding:10px;text-align:center;opacity:.45;background:#fff}
+.stamp.on{opacity:1;border:2px solid var(--ok);background:var(--okbg)}
+.stamp .e{font-size:34px}
+.stamp small{display:block;font-weight:700}
+input.name{font:inherit;font-size:20px;padding:12px 14px;border:2px solid var(--line);border-radius:12px;width:min(100%,360px)}
+[hidden]{display:none!important}

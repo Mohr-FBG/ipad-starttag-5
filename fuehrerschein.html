@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Der iPad-Führerschein – iPad-Starttag</title>
+<meta name="claude:search" content="Interaktive Lernseite für den iPad-Einführungstag einer fünften Klasse. Kinder arbeiten sieben Missionen zu iPad-Bedienung, Gesten, Outlook, Teams, OneNote und OneDrive durch, mit Gesten-Trainer, Quiz, Abzeichen und iPad-Führerschein. Bunte Missionskarten, Handreichung und Laufzettel für Lehrkräfte.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="assets/icon.png"><link rel="icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>:root{--c:#e07600;--c2:#fff1dc}</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<div class="bar noprint"><a class="home" href="index.html">← Alle Missionen</a><span class="stars">🏅</span></div>
+<div class="hero"><div class="icon">🪪</div><div><h1>Der iPad-Führerschein</h1><p>Die Abschlussprüfung</p></div></div>
+</div></header>
+<main class="wrap">
+
+<div class="card goal"><h3>🎯 Die letzte Prüfung</h3>
+<p>Jetzt zeigst du, was du heute gelernt hast. Im Quiz kommen Fragen aus allen Missionen. Wenn du es schaffst, bekommst du deinen <b>iPad-Führerschein</b>.</p></div>
+
+<h2>1 · Dein Name</h2>
+<p><input class="name" id="name" placeholder="Vorname und Klasse, z. B. Mia 5b" autocomplete="off"></p>
+
+<div class="quiz" data-quiz="fs"></div>
+
+<h2>2 · Dein Führerschein</h2>
+<div class="license" id="license">
+<h2>🪪 iPad-Führerschein</h2>
+<div class="who" id="lic-name">…</div>
+<p id="lic-date"></p>
+<div class="stamps" id="stamps"></div>
+<p id="lic-extra"></p>
+</div>
+<ul class="tasks">
+<li data-id="fs-shot"><span><b>Bildschirmfoto machen</b><span class="how">Mach ein Bildschirmfoto von deinem Führerschein (obere Taste + Lauter).</span></span></li>
+<li data-id="fs-teams"><span><b>Abgeben</b><span class="how">Öffne in Teams im Klassen-Team die Aufgabe „Mein iPad-Führerschein“, hänge das Foto an und tippe auf <b>Abgeben</b>.</span></span></li>
+</ul>
+<div class="next"><a class="btn ghost" href="m6-onedrive.html">← Mission 6</a><a class="btn" href="index.html">Zur Übersicht</a></div>
+
+</main>
+<footer class="wrap"><img src="assets/logo.png" alt="FBG Schwerte">iPad-Starttag Klasse 5 · Friedrich-Bährens-Gymnasium Schwerte</footer>
+<script src="assets/config.js"></script>
+<script>window.QUIZ={fs:{title:"Führerschein-Prüfung",code:"IPADPROFI",pass:0.75,questions:[
+{q:"Wie kommst du aus jeder App zurück zum Home-Bildschirm?",a:["Von unten nach oben wischen","Zweimal auf die Lautstärke drücken","Das iPad drehen"],c:0,why:"Von unten nach oben wischen bringt dich nach Hause."},
+{q:"Wo stellst du schnell die Helligkeit ein?",a:["Im Kontrollzentrum (oben rechts nach unten wischen)","In OneNote","In Outlook"],c:0,why:"Das Kontrollzentrum öffnest du oben rechts."},
+{q:"In welcher App schreibst du eine Mail an deine Lehrkraft?",a:["Outlook","OneNote","OneDrive"],c:0,why:"Outlook ist unser Mail-Programm."},
+{q:"Wo bekommst du Aufgaben und gibst sie ab?",a:["In Teams bei „Aufgaben“","In der Kamera","In den Einstellungen"],c:0,why:"Aufgaben kommen über Teams."},
+{q:"Welche App ist dein digitales Heft?",a:["OneNote","OneDrive","Outlook"],c:0,why:"Im Kursnotizbuch in OneNote führst du dein Heft."},
+{q:"Wo speicherst du Dateien sicher in der Cloud?",a:["OneDrive","Fotos","Kontrollzentrum"],c:0,why:"OneDrive ist deine Schultasche in der Wolke."},
+{q:"Wer sieht deinen eigenen Bereich im Kursnotizbuch?",a:["Nur du und die Lehrkraft","Die ganze Klasse","Niemand, auch nicht die Lehrkraft"],c:0,why:"Dein Bereich ist zwischen dir und der Lehrkraft."},
+{q:"Eine Mail fragt nach deinem Passwort. Was tust du?",a:["Nicht antworten und einer Lehrkraft zeigen","Passwort eintippen","An Freunde weiterleiten"],c:0,why:"Niemand von der Schule fragt per Mail nach Passwörtern."},
+{q:"Was machst du, wenn die Lehrkraft „iPads flach!“ sagt?",a:["Bildschirm nach unten legen und zuhören","Schnell weiterspielen","Das iPad ausschalten"],c:0,why:"So hören alle zu."},
+{q:"Was gilt für Fotos von Mitschülern?",a:["Nur mit Erlaubnis und nie in Teams posten","Immer erlaubt","Nur in der Pause erlaubt"],c:0,why:"Jeder entscheidet selbst über Fotos von sich."},
+{q:"Wann ist eine Teams-Aufgabe bei der Lehrkraft angekommen?",a:["Nach dem Tippen auf „Abgeben“","Nach dem Öffnen","Nach dem Lesen"],c:0,why:"Erst „Abgeben“ reicht die Aufgabe ein."},
+{q:"Wie siehst du alle offenen Apps?",a:["Von unten wischen und in der Mitte kurz anhalten","Oben links nach unten wischen","Lange auf die obere Taste drücken"],c:0,why:"Das ist der App-Umschalter."}
+]}};</script>
+<script>
+(function(){
+  const M=[["m1","📱","Hallo iPad"],["m2","👆","Gesten"],["m3","📧","Outlook"],["m4","💬","Teams"],["m5","📓","OneNote"],["m6","☁️","OneDrive"],["fs","🪪","Prüfung"]];
+  function render(){
+    const S=window.STARTTAG||{badges:{}}; const n=document.getElementById("name");
+    document.getElementById("lic-name").textContent = S.name || "Trag oben deinen Namen ein";
+    document.getElementById("lic-date").textContent = "Ausgestellt am " + new Date().toLocaleDateString("de-DE") + " · Friedrich-Bährens-Gymnasium";
+    document.getElementById("stamps").innerHTML = M.map(m=>`<div class="stamp ${S.badges&&S.badges[m[0]]?"on":""}"><div class="e">${m[1]}</div><small>${m[2]}</small>${S.badges&&S.badges[m[0]]?"✅":"–"}</div>`).join("");
+    const k = M.filter(m=>S.badges&&S.badges[m[0]]).length;
+    document.getElementById("lic-extra").innerHTML = `<b>${k} von 7 Abzeichen</b>` + (S.gestenBest?` · Gesten-Trainer-Bestzeit: ${S.gestenBest} s`:"") + (k===7?" · 🏆 <b>iPad-Profi!</b>":"");
+  }
+  document.addEventListener("DOMContentLoaded",()=>{
+    const S=window.STARTTAG, n=document.getElementById("name");
+    n.value=S.name||""; n.addEventListener("input",()=>{S.name=n.value.trim(); window.STARTTAG_SAVE(); render();});
+    render();
+  });
+  window.onQuizPassed = render;
+})();
+</script>
+<script src="assets/app.js"></script>
+</body>
+</html>
