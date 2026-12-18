@@ -6,6 +6,6 @@ window.CONFIG = {
   wlanName: "[WLAN-Name eintragen]",          // z. B. "FBG-Schueler"
   iservAdresse: "[IServ-Adresse eintragen]",   // z. B. "fbg-schwerte.de"
   iservBenutzer: "vorname.nachname",          // Aufbau des IServ-Benutzernamens
-  msMail: "[vorname.nachname@schule.de]",     // Aufbau der Microsoft-Adresse der Schüler
+  msMail: "vorname.nachname@fbg.schwerte.de", // Aufbau der Microsoft-Adresse der Schüler
   helpdesk: "Hilfe-Ecke bei der zweiten Klassenleitung"
 };
