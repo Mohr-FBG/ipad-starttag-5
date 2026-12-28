@@ -18,6 +18,14 @@
 </div></header>
 <main class="wrap">
 
+<div class="card" id="pz-lock" style="border:3px solid #c27c00;text-align:center">
+<div style="font-size:64px">🔒</div>
+<h3>Die Profi-Zone ist noch verschlossen</h3>
+<p>Wenn du alle Missionen geschafft hast, bekommst du von deiner Lehrkraft den Code.</p>
+<form id="pz-form" autocomplete="off"><input class="name" id="pz-code" placeholder="Code eingeben" style="text-align:center;text-transform:uppercase"> <button class="btn" type="submit">Öffnen</button></form>
+<p id="pz-msg" style="min-height:1.5em;font-weight:700"></p>
+</div>
+<div id="pz-content" hidden>
 <div class="card goal"><h3>⭐ Willkommen in der Profi-Zone!</h3>
 <p>Du bist mit einer Mission schon fertig? Super! Hier warten Aufgaben für echte iPad-Profis. Du musst nicht alles schaffen. Such dir aus, was dich interessiert, und arbeite dich von ⭐ zu ⭐⭐⭐ hoch.</p>
 <p>Wichtig: Erst die Mission fertig machen, dann in die Profi-Zone. Und als iPad-Scout hilfst du anderen, ohne für sie zu tippen.</p></div>
@@ -46,6 +54,7 @@
 </div>
 
 <div class="quiz" data-quiz="pz"></div>
+</div>
 <div class="next"><a class="btn ghost" href="index.html">← Übersicht</a></div>
 
 </main>
@@ -60,6 +69,7 @@
 {q:"Wie findest du in OneNote schnell ein bestimmtes Wort?",a:["Mit der Lupe suchen","Alle Seiten durchblättern","Gar nicht"],c:0,why:"Die Suche findet Wörter in allen Seiten."},
 {q:"Du bist mit deiner Mission fertig und dein Nachbar braucht Hilfe. Was machst du als iPad-Scout?",a:["Ich erkläre es ihm, er tippt selbst","Ich nehme sein iPad und mache es für ihn","Ich sage ihm die Lösung des Quiz"],c:0,why:"Scouts erklären. So lernt dein Nachbar es wirklich."}
 ]}};</script>
+<script>document.addEventListener('DOMContentLoaded',()=>{const K='ipadStarttag.profi',L=document.getElementById('pz-lock'),C=document.getElementById('pz-content'),f=document.getElementById('pz-form'),i=document.getElementById('pz-code'),m=document.getElementById('pz-msg');const open=()=>{L.hidden=true;C.hidden=false;};let ok=false;try{ok=localStorage.getItem(K)==='1'}catch(e){}if(ok)open();f.addEventListener('submit',e=>{e.preventDefault();const want=String((window.CONFIG||{}).profiCode||'').trim().toUpperCase();if(want&&i.value.trim().toUpperCase()===want){try{localStorage.setItem(K,'1')}catch(e){}open();window.scrollTo(0,0);}else{m.textContent='❌ Das ist nicht der richtige Code. Frag deine Lehrkraft.';i.select();}});});</script>
 <script src="assets/app.js"></script>
 </body>
 </html>
