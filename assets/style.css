@@ -115,3 +115,4 @@ th{background:var(--c2)}
 .stamp small{display:block;font-weight:700}
 input.name{font:inherit;font-size:20px;padding:12px 14px;border:2px solid var(--line);border-radius:12px;width:min(100%,360px)}
 [hidden]{display:none!important}
+main>h3{margin-top:1.3em}
