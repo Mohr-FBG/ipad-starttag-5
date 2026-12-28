@@ -3,7 +3,7 @@
 Interaktives Material für den Einführungstag der iPads in Klasse 5 (6 Unterrichtsstunden, durchgeführt von den beiden Klassenleitungen).
 
 **Für die Kinder:** `index.html` – sieben Missionen mit Quiz, Abzeichen und Geheimcodes bis zum iPad-Führerschein.
-**Für Lehrkräfte:** `lehrkraefte.html` – Ablaufplan, Rollen, Vorbereitung, Lösung für das WLAN-/Passwortproblem, Hilfe bei Problemen, Elternbrief. `laufzettel.html` – Laufzettel und Klassenliste zum Drucken.
+**Für Lehrkräfte:** eigener Bereich unter `lehrkraefte/` (wird von den Schülerseiten nicht verlinkt): `lehrkraefte/index.html` – Übersicht mit QR-Code und Codes, `lehrkraefte/handreichung.html` – Checkliste, Ablaufplan, Rollen, Vorbereitung, WLAN-/Passwortlösung, Hilfe bei Problemen, Elternbrief, `lehrkraefte/laufzettel.html` – Laufzettel und Klassenliste zum Drucken.
 
 | Seite | Inhalt |
 |---|---|
