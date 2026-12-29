@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Der iPad-Führerschein – iPad-Starttag</title>
-<meta name="claude:search" content="Interaktive Lernseite für den iPad-Einführungstag einer fünften Klasse. Kinder arbeiten sieben Missionen zu iPad-Bedienung, Gesten, Outlook, Teams, OneNote und OneDrive durch, mit Gesten-Trainer, Quiz, Abzeichen und iPad-Führerschein. Bunte Missionskarten, Handreichung und Laufzettel für Lehrkräfte.">
+<meta name="claude:search" content="Interaktive Lernseite für den iPad-Einführungstag einer fünften Klasse. Kinder arbeiten acht Missionen zu iPad-Bedienung, Gesten, Passwörtern, Outlook, Teams, OneNote, OneDrive und WebUntis durch, mit Gesten-Trainer, Quiz, Abzeichen und iPad-Führerschein. Bunte Missionskarten, Handreichung und Laufzettel für Lehrkräfte.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="apple-touch-icon" href="assets/icon.png"><link rel="icon" href="assets/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
@@ -36,9 +36,10 @@
 </div>
 <ul class="tasks">
 <li data-id="fs-shot"><span><b>Bildschirmfoto machen</b><span class="how">Mach ein Bildschirmfoto von deinem Führerschein (obere Taste + Lauter).</span></span></li>
-<li data-id="fs-teams"><span><b>Abgeben</b><span class="how">Öffne in Teams im Klassen-Team die Aufgabe „Mein iPad-Führerschein“, hänge das Foto an und tippe auf <b>Abgeben</b>.</span></span></li>
+<li data-id="fs-on"><span><b>In OneNote ablegen</b><span class="how">Öffne in OneNote dein Kursnotizbuch und darin <b>deinen eigenen Bereich</b>. Lege eine neue Seite „Mein iPad-Führerschein“ an und füge das Bildschirmfoto ein (Einfügen → Bilder → Fotos).</span></span></li>
+<li data-id="fs-teams"><span><b>Abgeben (wenn deine Klassenleitung es sagt)</b><span class="how">Öffne in Teams im Klassen-Team die Aufgabe „Mein iPad-Führerschein“, hänge das Foto an und tippe auf <b>Abgeben</b>.</span></span></li>
 </ul>
-<div class="next"><a class="btn ghost" href="m6-onedrive.html">← Mission 6</a><a class="btn" href="index.html">Zur Übersicht</a></div>
+<div class="next"><a class="btn ghost" href="m8-webuntis.html">← Mission 8</a><a class="btn" href="index.html">Zur Übersicht</a></div>
 
 </main>
 <footer class="wrap"><img src="assets/logo.png" alt="FBG Schwerte">iPad-Starttag Klasse 5 · Friedrich-Bährens-Gymnasium Schwerte</footer>
@@ -55,11 +56,13 @@
 {q:"Was machst du, wenn die Lehrkraft „iPads flach!“ sagt?",a:["Bildschirm nach unten legen und zuhören","Schnell weiterspielen","Das iPad ausschalten"],c:0,why:"So hören alle zu."},
 {q:"Was gilt für Fotos von Mitschülern?",a:["Nur mit Erlaubnis und nie in Teams posten","Immer erlaubt","Nur in der Pause erlaubt"],c:0,why:"Jeder entscheidet selbst über Fotos von sich."},
 {q:"Wann ist eine Teams-Aufgabe bei der Lehrkraft angekommen?",a:["Nach dem Tippen auf „Abgeben“","Nach dem Öffnen","Nach dem Lesen"],c:0,why:"Erst „Abgeben“ reicht die Aufgabe ein."},
+{q:"Wo siehst du, ob deine Mathestunde morgen ausfällt?",a:["In WebUntis (Untis Mobile)","In OneDrive","In der Kamera"],c:0,why:"Vertretungen und Ausfälle stehen im Stundenplan in WebUntis."},
+{q:"Wo speicherst du deine Schul-Passwörter sicher auf dem iPad?",a:["In der App „Passwörter“","In einem Foto","In einem Teams-Beitrag"],c:0,why:"Die App Passwörter ist dein Tresor."},
 {q:"Wie siehst du alle offenen Apps?",a:["Von unten wischen und in der Mitte kurz anhalten","Oben links nach unten wischen","Lange auf die obere Taste drücken"],c:0,why:"Das ist der App-Umschalter."}
 ]}};</script>
 <script>
 (function(){
-  const M=[["m1","📱","Hallo iPad"],["m2","👆","Gesten"],["m3","📧","Outlook"],["m4","💬","Teams"],["m5","📓","OneNote"],["m6","☁️","OneDrive"],["fs","🪪","Prüfung"]];
+  const M=[["m1","📱","Hallo iPad"],["m2","👆","Gesten"],["m0","🔐","Passwörter"],["m3","📧","Outlook"],["m4","💬","Teams"],["m5","📓","OneNote"],["m6","☁️","OneDrive"],["m7","🗓️","WebUntis"],["fs","🪪","Prüfung"]];
   function render(){
     const S=window.STARTTAG||{badges:{}}; const n=document.getElementById("name");
     document.getElementById("lic-name").textContent = S.name || "Trag oben deinen Namen ein";

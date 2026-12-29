@@ -2,19 +2,21 @@
 
 Interaktives Material für den Einführungstag der iPads in Klasse 5 (6 Unterrichtsstunden, durchgeführt von den beiden Klassenleitungen).
 
-**Für die Kinder:** `index.html` – sieben Missionen mit Quiz, Abzeichen und Geheimcodes bis zum iPad-Führerschein.
+**Für die Kinder:** `index.html` – acht Missionen mit Quiz, Abzeichen und Geheimcodes bis zum iPad-Führerschein.
 **Für Lehrkräfte:** eigener Bereich unter `lehrkraefte/` (wird von den Schülerseiten nicht verlinkt): `lehrkraefte/index.html` – Übersicht mit QR-Code und Codes, `lehrkraefte/handreichung.html` – Checkliste, Ablaufplan, Rollen, Vorbereitung, WLAN-/Passwortlösung, Hilfe bei Problemen, Elternbrief, `lehrkraefte/laufzettel.html` – Laufzettel und Klassenliste zum Drucken.
 
 | Seite | Inhalt |
 |---|---|
-| `vorab-passwort.html` | Vorbereitungsstunde ca. 1 Woche vorher: sicheres Passwort, IServ-Startpasswort ändern |
-| `m1-hallo-ipad.html` | Tasten, sperren/ausschalten, WLAN, Seite auf den Home-Bildschirm, iPad-Regeln |
+| `m1-hallo-ipad.html` | Tasten, gemeinsam ins WLAN, Apps im Vollbildmodus, IServ „Lokales Netzwerk“, iPad-Regeln |
 | `m2-gesten.html` | Gesten-Trainer mit Stoppuhr (Tippen, Doppeltippen, Halten, Wischen, Ziehen, Zoomen, Drehen), Systemgesten, Kontrollzentrum |
-| `m3-outlook.html` | Microsoft-Anmeldung, Mails lesen/antworten/schreiben, gute Mail, Phishing |
-| `m4-teams.html` | Teams, Kanäle, Beiträge, Aufgaben abgeben, Teams-Regeln |
-| `m5-onenote.html` | Kursnotizbuch (drei Bereiche), erste Heftseite, Zeichnen, Bilder |
-| `m6-onedrive.html` | Cloud, Ordner, Hochladen, Dateinamen, Dateien-App |
-| `fuehrerschein.html` | Abschlussprüfung und Führerschein als Bildschirmfoto für Teams |
+| `m3-passwoerter.html` | Welche Passwörter es gibt, Merksatz-Trick, Apple-App „Passwörter“ |
+| `m4-outlook.html` | Microsoft-Anmeldung, Mails lesen/antworten, Antworten vs. Allen antworten, wann eine Mail an Lehrkräfte, Phishing |
+| `m5-teams.html` | Teams, Listenansicht, Glocke, Beiträge, Aufgaben abgeben, Teams-Regeln |
+| `m6-onenote.html` | Kursnotizbuch (drei Bereiche), erste Heftseite, Zeichnen, Kamera, Material holen/Austeilen |
+| `m7-onedrive.html` | Cloud, Ordner, Hochladen, Dateinamen, Dateien-App |
+| `m8-webuntis.html` | Untis Mobile per SSO, Vertretungen, Raumänderungen, Abwesenheiten |
+| `fuehrerschein.html` | Abschlussprüfung, Führerschein als Bildschirmfoto in OneNote (und optional Teams) |
+| `profi.html` | Profi-Zone für Schnelle (per Code gesperrt) |
 
 ## Anpassen
 - Schulspezifische Angaben (WLAN-Name, IServ-Adresse, Aufbau der Mailadressen): `assets/config.js`
