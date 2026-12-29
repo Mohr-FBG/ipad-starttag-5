@@ -69,7 +69,7 @@
     document.getElementById("lic-date").textContent = "Ausgestellt am " + new Date().toLocaleDateString("de-DE") + " · Friedrich-Bährens-Gymnasium";
     document.getElementById("stamps").innerHTML = M.map(m=>`<div class="stamp ${S.badges&&S.badges[m[0]]?"on":""}"><div class="e">${m[1]}</div><small>${m[2]}</small>${S.badges&&S.badges[m[0]]?"✅":"–"}</div>`).join("");
     const k = M.filter(m=>S.badges&&S.badges[m[0]]).length;
-    document.getElementById("lic-extra").innerHTML = `<b>${k} von 7 Abzeichen</b>` + (S.gestenBest?` · Gesten-Trainer-Bestzeit: ${S.gestenBest} s`:"") + (k===7?" · 🏆 <b>iPad-Profi!</b>":"");
+    document.getElementById("lic-extra").innerHTML = `<b>${k} von ${M.length} Abzeichen</b>` + (S.gestenBest?` · Gesten-Trainer-Bestzeit: ${S.gestenBest} s`:"") + (k>=M.length?" · 🏆 <b>iPad-Profi!</b>":"");
   }
   document.addEventListener("DOMContentLoaded",()=>{
     const S=window.STARTTAG, n=document.getElementById("name");

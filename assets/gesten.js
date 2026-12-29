@@ -43,7 +43,7 @@
     const S = window.STARTTAG; const best = S.gestenBest;
     if (!best || +s < best) { S.gestenBest = +s; window.STARTTAG_SAVE(); }
     title.textContent = "🎉 Geschafft in " + s + " Sekunden!";
-    info.textContent = "Deine Bestzeit: " + window.STARTTAG.gestenBest + " s. Schaffst du es noch schneller?";
+    info.textContent = "Deine Bestzeit: " + window.STARTTAG.gestenBest + " s. 📸 Mach jetzt ein Bildschirmfoto von deiner Zeit! Du brauchst es später in Outlook, Teams und OneNote.";
     stage.innerHTML = `<div class="obj">🏆</div>`;
     startBtn.textContent = "Nochmal"; startBtn.hidden = false; skipBtn.hidden = true;
     const li = document.querySelector('[data-id="m2-trainer"]'); if (li && !li.classList.contains("done")) li.click();
