@@ -13,8 +13,8 @@
 
   // Sterne-Zähler
   function stars(){
-    const n = ["m1","m2","m0","m3","m4","m5","m6","m7","fs"].filter(k => S.badges[k]).length;
-    document.querySelectorAll(".stars").forEach(el => el.textContent = "🏅 " + n + " / 9 Abzeichen");
+    const n = ["m1","m2","m0","m3","m4","m5","m7","fs"].filter(k => S.badges[k]).length;
+    document.querySelectorAll(".stars").forEach(el => el.textContent = "🏅 " + n + " / 8 Abzeichen");
     document.querySelectorAll(".m[data-m]").forEach(el => el.classList.toggle("got", !!S.badges[el.dataset.m]));
   }
   window.STARTTAG_STARS = stars;

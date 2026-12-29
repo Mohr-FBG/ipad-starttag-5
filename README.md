@@ -2,7 +2,7 @@
 
 Interaktives Material für den Einführungstag der iPads in Klasse 5 (6 Unterrichtsstunden, durchgeführt von den beiden Klassenleitungen).
 
-**Für die Kinder:** `index.html` – acht Missionen mit Quiz, Abzeichen und Geheimcodes bis zum iPad-Führerschein.
+**Für die Kinder:** `index.html` – sieben Missionen mit Quiz, Abzeichen und Geheimcodes bis zum iPad-Führerschein.
 **Für Lehrkräfte:** eigener Bereich unter `lehrkraefte/` (wird von den Schülerseiten nicht verlinkt): `lehrkraefte/index.html` – Übersicht mit QR-Code und Codes, `lehrkraefte/handreichung.html` – Checkliste, Ablaufplan, Rollen, Vorbereitung, WLAN-/Passwortlösung, Hilfe bei Problemen, Elternbrief, `lehrkraefte/laufzettel.html` – Laufzettel und Klassenliste zum Drucken.
 
 | Seite | Inhalt |
@@ -13,9 +13,9 @@ Interaktives Material für den Einführungstag der iPads in Klasse 5 (6 Unterric
 | `m4-outlook.html` | Microsoft-Anmeldung, Mails lesen/antworten, Antworten vs. Allen antworten, wann eine Mail an Lehrkräfte, Phishing |
 | `m5-teams.html` | Teams, Listenansicht, Glocke, Beiträge, Aufgaben abgeben, Teams-Regeln |
 | `m6-onenote.html` | Kursnotizbuch (drei Bereiche), erste Heftseite, Zeichnen, Kamera, Material holen/Austeilen |
-| `m7-onedrive.html` | Cloud, Ordner, Hochladen, Dateinamen, Dateien-App |
-| `m8-webuntis.html` | Untis Mobile per SSO, Vertretungen, Raumänderungen, Abwesenheiten |
+| `m7-webuntis.html` | Untis Mobile per SSO, Vertretungen, Raumänderungen, Abwesenheiten |
 | `fuehrerschein.html` | Abschlussprüfung, Führerschein als Bildschirmfoto in OneNote (und optional Teams) |
+| `extra-onedrive.html` | Freiwillige Extra-Mission OneDrive: Cloud, Ordner, Hochladen, Dateinamen (zählt nicht für den Führerschein) |
 | `profi.html` | Profi-Zone für Schnelle (per Code gesperrt) |
 
 ## Anpassen

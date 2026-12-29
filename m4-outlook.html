@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mission 4: Post für dich – iPad-Starttag</title>
-<meta name="claude:search" content="Interaktive Lernseite für den iPad-Einführungstag einer fünften Klasse. Kinder arbeiten acht Missionen zu iPad-Bedienung, Gesten, Passwörtern, Outlook, Teams, OneNote, OneDrive und WebUntis durch, mit Gesten-Trainer, Quiz, Abzeichen und iPad-Führerschein. Bunte Missionskarten, Handreichung und Laufzettel für Lehrkräfte.">
+<meta name="claude:search" content="Interaktive Lernseite für den iPad-Einführungstag einer fünften Klasse. Kinder arbeiten sieben Missionen zu iPad-Bedienung, Gesten, Passwörtern, Outlook, Teams, OneNote, OneDrive und WebUntis durch, mit Gesten-Trainer, Quiz, Abzeichen und iPad-Führerschein. Bunte Missionskarten, Handreichung und Laufzettel für Lehrkräfte.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="apple-touch-icon" href="assets/icon.png"><link rel="icon" href="assets/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
@@ -33,11 +33,12 @@
 <div class="tip">Wenn du in Outlook angemeldet bist, kennen dich Teams, OneNote und OneDrive meistens schon. Dort musst du dann nur noch dein Konto antippen.</div>
 
 <h2>2 · Deine ersten E-Mails</h2>
+<p class="legend"><span class="ptag">Pflicht</span> = das schaffen alle. Aufgaben ohne Markierung machst du, wenn du noch Zeit hast.</p>
 <ul class="tasks">
-<li data-id="m3-in"><span><b>Posteingang finden</b><span class="how">Deine Klassenleitung hat dir eine Willkommens-Mail geschickt. Öffne sie und lies sie.</span></span></li>
-<li data-id="m3-re"><span><b>Antworten (nur an die Klassenleitung!)</b><span class="how">Tippe auf <b><svg viewBox="0 0 32 24" width="26" height="20" style="vertical-align:-4px" fill="none" stroke="#a020c8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 5 4 11l6 6"/><path d="M4 11h12a10 10 0 0 1 10 10"/></svg> „Antworten“</b>, nicht auf <svg viewBox="0 0 32 24" width="26" height="20" style="vertical-align:-4px" fill="none" stroke="#a020c8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5 3 11l6 6"/><path d="M14 5 8 11l6 6"/><path d="M8 11h10a10 10 0 0 1 10 10"/></svg> „Allen antworten“. Prüfe oben bei „An“: Dort darf nur deine Klassenleitung stehen. Beantworte die Frage aus der Mail und tippe auf „Senden“ (Papierflieger).</span></span></li>
+<li class="pflicht" data-id="m3-in"><span><b>Posteingang finden</b><span class="how">Deine Klassenleitung hat dir eine Willkommens-Mail geschickt. Öffne sie und lies sie.</span></span></li>
+<li class="pflicht" data-id="m3-re"><span><b>Antworten (nur an die Klassenleitung!)</b><span class="how">Tippe auf <b><svg viewBox="0 0 32 24" width="26" height="20" style="vertical-align:-4px" fill="none" stroke="#a020c8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 5 4 11l6 6"/><path d="M4 11h12a10 10 0 0 1 10 10"/></svg> „Antworten“</b>, nicht auf <svg viewBox="0 0 32 24" width="26" height="20" style="vertical-align:-4px" fill="none" stroke="#a020c8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5 3 11l6 6"/><path d="M14 5 8 11l6 6"/><path d="M8 11h10a10 10 0 0 1 10 10"/></svg> „Allen antworten“. Prüfe oben bei „An“: Dort darf nur deine Klassenleitung stehen. Beantworte die Frage aus der Mail und tippe auf „Senden“ (Papierflieger).</span></span></li>
 <li data-id="m3-new"><span><b>Eine neue Mail schreiben</b><span class="how">Tippe auf „Neue E-Mail“. Schreib an deine Klassenleitung mit dem Betreff „Hallo aus der 5“. Erzähl in zwei Sätzen, worauf du dich mit dem iPad freust.</span></span></li>
-<li data-id="m3-sent"><span><b>Gesendet prüfen</b><span class="how">Finde den Ordner „Gesendet“. Ist deine Mail dort?</span></span></li>
+<li class="pflicht" data-id="m3-sent"><span><b>Gesendet prüfen</b><span class="how">Finde den Ordner „Gesendet“. Ist deine Mail dort?</span></span></li>
 </ul>
 
 <div class="card" style="border:3px solid var(--bad)">
@@ -87,17 +88,17 @@
 <footer class="wrap"><img src="assets/logo.png" alt="FBG Schwerte">iPad-Starttag Klasse 5 · Friedrich-Bährens-Gymnasium Schwerte</footer>
 <script src="assets/config.js"></script>
 <script>window.QUIZ={m3:{title:"Outlook-Quiz",code:"POSTBOTE",questions:[
-{q:"Welcher Betreff ist am besten?",a:["Krankmeldung für Mittwoch, 11. Februar","Hallo","???"],c:0,why:"Ein guter Betreff verrät sofort, worum es geht."},
-{q:"Was gehört ans Ende einer Mail?",a:["Ein Gruß und dein Name","Nichts","Dein Passwort"],c:0,why:"Mit Gruß und Namen weiß jeder, von wem die Mail ist."},
-{q:"Du bekommst eine Mail: „Dein Konto wird gesperrt! Gib hier dein Passwort ein.“ Was tust du?",a:["Nichts anklicken und die Mail einer Lehrkraft oder den Eltern zeigen","Schnell das Passwort eingeben","Die Mail an alle weiterleiten"],c:0,why:"Das ist eine Betrugsmail (Phishing). Die Schule fragt nie per Mail nach Passwörtern."},
-{q:"Wo findest du Mails, die du selbst verschickt hast?",a:["Im Ordner „Gesendet“","Im Posteingang","Im Papierkorb"],c:0,why:"Alles, was du verschickst, landet in „Gesendet“."},
-{q:"Deine Klassenleitung hat eine Mail an die ganze Klasse geschickt. Du willst ihr antworten. Was tippst du an?",a:["„Antworten“: dann geht die Mail nur an die Klassenleitung","„Allen antworten“: dann geht die Mail an die ganze Klasse","Egal, das ist dasselbe"],c:0,why:"Mit „Allen antworten“ bekäme die ganze Klasse deine Antwort. Prüfe vor dem Senden immer, wer bei „An“ steht."},
-{q:"In welchem Fall schreibst du deiner Lehrkraft eine Mail?",a:["Ich bin krank und melde mich bei meiner Klassenleitung.","Ich habe mein Mathebuch vergessen.","Ich verstehe eine Hausaufgabe nicht."],c:0,why:"Mails nur in wichtigen Fällen: krank, Probleme mit anderen oder wichtige Fragen zur Klasse. Bei Hausaufgaben oder vergessenem Material fragst du andere Kinder oder die Lehrkraft in der nächsten Stunde."},
-{q:"Beim Eintippen der Adresse schlägt Outlook „Klasse 5b“ vor. Was tust du?",a:["Ich nehme die Liste nicht, sonst bekommt die ganze Klasse meine Mail.","Ich nehme die Liste, dann lesen es mehr.","Ich schicke die Mail an alle Schülerinnen und Schüler."],c:0,why:"Hinter einer Liste stecken viele Menschen. An Listen schreibst du nie."},
-{q:"Mit welchem Symbol verschickst du eine Mail?",a:["Papierflieger","Büroklammer","Fahne"],c:0,why:"Papierflieger = Senden. Büroklammer = Anhang. Fahne = Markieren."},
-{q:"Wie hängst du ein Foto an eine Mail?",a:["Mit der Büroklammer","Mit dem Papierflieger","Gar nicht, das geht nicht"],c:0,why:"Über die Büroklammer fügst du Fotos und Dateien hinzu."},
-{q:"Es ist 22 Uhr. Deine Lehrkraft hat noch nicht geantwortet. Was denkst du?",a:["Normal, Lehrkräfte antworten nicht sofort, sondern in den nächsten Tagen.","Ich schreibe zehn weitere Mails.","Die Mail ist bestimmt kaputt."],c:0,why:"Auch Lehrkräfte haben Feierabend. Hab ein bisschen Geduld."},
-{q:"Welche Anrede passt für eine Mail an deine Lehrerin?",a:["Hallo Frau Schmidt,","Ey du,","Yo!"],c:0,why:"In der Schule schreibst du höflich."}
+{q:"Welcher Betreff ist am besten?",a:["Krankmeldung für Mittwoch, 11. Februar", "Krank", "Wichtig!!!", "Mail von Mia aus der 5b"],c:0,why:"Ein guter Betreff verrät sofort, worum es geht."},
+{q:"Was gehört ans Ende einer Mail?",a:["Ein Gruß und dein Name", "Nur dein Name", "Deine Klasse und dein Geburtstag", "Ein Gruß und deine Handynummer"],c:0,why:"Mit Gruß und Namen weiß jeder, von wem die Mail ist."},
+{q:"Du bekommst eine Mail: „Dein Konto wird gesperrt! Gib hier dein Passwort ein.“ Was tust du?",a:["Nichts anklicken und die Mail einer Lehrkraft oder den Eltern zeigen", "Den Link öffnen, aber nur nachschauen, nichts eintippen", "Antworten und fragen, ob die Mail echt ist", "Die Mail an Freunde weiterleiten, um sie zu warnen"],c:0,why:"Das ist eine Betrugsmail (Phishing). Die Schule fragt nie per Mail nach Passwörtern."},
+{q:"Wo findest du Mails, die du selbst verschickt hast?",a:["Im Ordner „Gesendet“", "Im Ordner „Entwürfe“", "Im Posteingang unter „Sonstige“", "Im Ordner „Archiv“"],c:0,why:"Alles, was du verschickst, landet in „Gesendet“."},
+{q:"Deine Klassenleitung hat eine Mail an die ganze Klasse geschickt. Du willst ihr antworten. Was tippst du an?",a:["„Antworten“: dann geht die Mail nur an die Klassenleitung", "„Allen antworten“: dann geht die Mail nur an die Klassenleitung", "„Weiterleiten“: dann geht die Mail an die Klassenleitung zurück", "Egal, das ist dasselbe"],c:0,why:"Mit „Allen antworten“ bekäme die ganze Klasse deine Antwort. Prüfe vor dem Senden immer, wer bei „An“ steht."},
+{q:"In welchem Fall schreibst du deiner Lehrkraft eine Mail?",a:["Ich bin krank und melde mich bei meiner Klassenleitung.", "Ich habe mein Mathebuch vergessen.", "Ich verstehe eine Hausaufgabe nicht.", "Ich möchte wissen, was wir morgen in Englisch machen."],c:0,why:"Mails nur in wichtigen Fällen: krank, Probleme mit anderen oder wichtige Fragen zur Klasse. Bei Hausaufgaben oder vergessenem Material fragst du andere Kinder oder die Lehrkraft in der nächsten Stunde."},
+{q:"Beim Eintippen der Adresse schlägt Outlook „Klasse 5b“ vor. Was tust du?",a:["Ich nehme die Liste nicht, sonst bekommt die ganze Klasse meine Mail.", "Ich nehme die Liste, die Lehrkraft gehört ja dazu.", "Ich nehme die Liste, aber setze sie in „Cc“.", "Ich nehme die Liste, wenn die Mail kurz ist."],c:0,why:"Hinter einer Liste stecken viele Menschen. An Listen schreibst du nie."},
+{q:"Mit welchem Symbol verschickst du eine Mail?",a:["Papierflieger", "Büroklammer", "Fahne", "Pfeil nach links"],c:0,why:"Papierflieger = Senden. Büroklammer = Anhang. Fahne = Markieren."},
+{q:"Wie hängst du ein Foto an eine Mail?",a:["Mit der Büroklammer", "Mit dem Papierflieger", "Mit der Fahne", "Foto in die Betreffzeile ziehen"],c:0,why:"Über die Büroklammer fügst du Fotos und Dateien hinzu."},
+{q:"Es ist 22 Uhr. Deine Lehrkraft hat noch nicht geantwortet. Was denkst du?",a:["Normal, Lehrkräfte antworten nicht sofort, sondern in den nächsten Tagen.", "Die Mail ist nicht angekommen, ich schicke sie noch einmal.", "Ich schreibe eine zweite Mail mit „Dringend!“ im Betreff.", "Ich frage in Teams im Klassen-Team nach."],c:0,why:"Auch Lehrkräfte haben Feierabend. Hab ein bisschen Geduld."},
+{q:"Welche Anrede passt für eine Mail an deine Lehrerin?",a:["Hallo Frau Schmidt,", "Hallo Schmidt,", "Hi Frau S.!", "Liebe Lehrerin,"],c:0,why:"In der Schule schreibst du höflich."}
 ]}};</script>
 <script src="assets/app.js"></script>
 </body>

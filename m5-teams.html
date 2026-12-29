@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mission 5: Mein Team – iPad-Starttag</title>
-<meta name="claude:search" content="Interaktive Lernseite für den iPad-Einführungstag einer fünften Klasse. Kinder arbeiten acht Missionen zu iPad-Bedienung, Gesten, Passwörtern, Outlook, Teams, OneNote, OneDrive und WebUntis durch, mit Gesten-Trainer, Quiz, Abzeichen und iPad-Führerschein. Bunte Missionskarten, Handreichung und Laufzettel für Lehrkräfte.">
+<meta name="claude:search" content="Interaktive Lernseite für den iPad-Einführungstag einer fünften Klasse. Kinder arbeiten sieben Missionen zu iPad-Bedienung, Gesten, Passwörtern, Outlook, Teams, OneNote, OneDrive und WebUntis durch, mit Gesten-Trainer, Quiz, Abzeichen und iPad-Führerschein. Bunte Missionskarten, Handreichung und Laufzettel für Lehrkräfte.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="apple-touch-icon" href="assets/icon.png"><link rel="icon" href="assets/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
@@ -34,14 +34,15 @@
 </div>
 
 <h2>2 · Los geht’s</h2>
+<p class="legend"><span class="ptag">Pflicht</span> = das schaffen alle. Aufgaben ohne Markierung machst du, wenn du noch Zeit hast.</p>
 <ul class="tasks">
 <li data-id="m4-teams"><span><b>Teams zählen</b><span class="how">Wie viele Teams hast du? Findest du dein Klassen-Team?</span></span></li>
-<li data-id="m4-view"><span><b>Kompakte Ansicht einstellen</b><span class="how">Tippe oben links auf dein <b>Profilbild</b> → <b>Einstellungen</b> → <b>Chats und Kanäle</b>. Wähle bei <b>Layouteinstellungen</b> die <b>Listenansicht</b> und bei <b>Anzeichen von Chats, Teams und Kanälen</b> die Option <b>Trennen</b>. Jetzt siehst du alle Teams und ihre Kanäle untereinander und findest schneller das richtige Fach.</span></span></li>
+<li class="pflicht" data-id="m4-view"><span><b>Kompakte Ansicht einstellen</b><span class="how">Tippe oben links auf dein <b>Profilbild</b> → <b>Einstellungen</b> → <b>Chats und Kanäle</b>. Wähle bei <b>Layouteinstellungen</b> die <b>Listenansicht</b> und bei <b>Anzeichen von Chats, Teams und Kanälen</b> die Option <b>Trennen</b>. Jetzt siehst du alle Teams und ihre Kanäle untereinander und findest schneller das richtige Fach.</span></span></li>
 <li data-id="m4-read"><span><b>Beitrag lesen</b><span class="how">Öffne dein Klassen-Team, Kanal „Allgemein“. Lies den Willkommens-Beitrag deiner Klassenleitung.</span></span></li>
 <li data-id="m4-react"><span><b>Reagieren</b><span class="how">Halte den Beitrag gedrückt und wähle ein Emoji, zum Beispiel 👍.</span></span></li>
-<li data-id="m4-reply"><span><b>Antworten</b><span class="how">Tippe unter dem Beitrag auf „Antworten“ und beantworte die Frage darin. Schreib unter den Beitrag, nicht als neuen Beitrag.</span></span></li>
-<li data-id="m4-task"><span><b>Aufgabe öffnen und abgeben</b><span class="how">Öffne im Klassen-Team die Aufgabe „Mein iPad-Starttag“. Füge als Anhang dein Bildschirmfoto vom Gesten-Trainer hinzu und tippe auf <b>Abgeben</b>.</span></span></li>
-<li data-id="m4-bell"><span><b>Glocke für den Kanal einschalten</b><span class="how">Öffne in deinem Klassen-Team den Kanal „Allgemein“. Tippe auf die drei Punkte oder die Glocke beim Kanalnamen und schalte die <b>Kanalbenachrichtigungen</b> ein („Alle Aktivitäten“). Sonst verpasst du neue Beiträge deiner Lehrkraft. Mach das später für jedes deiner Fach-Teams.</span></span></li>
+<li class="pflicht" data-id="m4-reply"><span><b>Antworten</b><span class="how">Tippe unter dem Beitrag auf „Antworten“ und beantworte die Frage darin. Schreib unter den Beitrag, nicht als neuen Beitrag.</span></span></li>
+<li class="pflicht" data-id="m4-task"><span><b>Aufgabe öffnen und abgeben</b><span class="how">Öffne im Klassen-Team die Aufgabe „Mein iPad-Starttag“. Füge als Anhang dein Bildschirmfoto vom Gesten-Trainer hinzu und tippe auf <b>Abgeben</b>.</span></span></li>
+<li class="pflicht" data-id="m4-bell"><span><b>Glocke für den Kanal einschalten</b><span class="how">Öffne in deinem Klassen-Team den Kanal „Allgemein“. Tippe auf die drei Punkte oder die Glocke beim Kanalnamen und schalte die <b>Kanalbenachrichtigungen</b> ein („Alle Aktivitäten“). Sonst verpasst du neue Beiträge deiner Lehrkraft. Mach das später für jedes deiner Fach-Teams.</span></span></li>
 <li data-id="m4-noti"><span><b>Aktivität ansehen</b><span class="how">Tippe auf „Aktivität“ (Glocke unten oder links). Hier siehst du, wenn dir jemand antwortet oder eine neue Aufgabe kommt.</span></span></li>
 </ul>
 
@@ -70,15 +71,15 @@
 <footer class="wrap"><img src="assets/logo.png" alt="FBG Schwerte">iPad-Starttag Klasse 5 · Friedrich-Bährens-Gymnasium Schwerte</footer>
 <script src="assets/config.js"></script>
 <script>window.QUIZ={m4:{title:"Teams-Quiz",code:"TEAMGEIST",questions:[
-{q:"Was ist ein Team in unserer Schule?",a:["Ein Fach in deiner Klasse, z. B. „5b Mathe“","Eine Fußballmannschaft","Ein privater Chat mit Freunden"],c:0,why:"Jedes Fach deiner Klasse hat ein eigenes Team."},
-{q:"Deine Lehrerin stellt im Kanal eine Frage. Wie antwortest du?",a:["Mit „Antworten“ direkt unter ihrem Beitrag","Mit einem neuen Beitrag ganz unten","Per SMS"],c:0,why:"So bleiben Frage und Antworten zusammen."},
-{q:"Wo findest du Arbeitsaufträge, die du abgeben musst?",a:["Bei „Aufgaben“","Im Kalender","In den Einstellungen"],c:0,why:"Aufträge mit Abgabe stehen bei „Aufgaben“."},
-{q:"Was bedeutet die Glocke „Aktivität“?",a:["Dort siehst du Neuigkeiten, Antworten und neue Aufgaben","Damit klingelst du zur Pause","Damit schaltest du den Ton aus"],c:0,why:"Die Aktivität zeigt dir alles Neue."},
-{q:"Jemand schreibt etwas Gemeines über dich in Teams. Was tust du?",a:["Screenshot machen und es einer Lehrkraft zeigen","Etwas noch Gemeineres zurückschreiben","Gar nichts sagen"],c:0,why:"Hol dir Hilfe. Lehrkräfte können Beiträge sehen und eingreifen."},
-{q:"Darfst du ein Foto deiner Mitschülerin im Team posten?",a:["Nein, keine Fotos von anderen","Ja, wenn es lustig ist","Ja, aber nur am Wochenende"],c:0,why:"Fotos von anderen werden nicht gepostet."},
-{q:"Du willst keinen neuen Beitrag in deinem Klassen-Team verpassen. Was stellst du ein?",a:["Die Kanalbenachrichtigungen (Glocke) auf „Alle Aktivitäten“","Den Bildschirm heller","Nichts, ich schaue einmal im Monat nach"],c:0,why:"Mit eingeschalteter Kanal-Glocke bekommst du eine Mitteilung, wenn ein neuer Beitrag kommt."},
-{q:"Es ist 21 Uhr. Musst du in Teams nachsehen, ob etwas Neues da ist?",a:["Nein, abends ist Ruhe","Ja, jede halbe Stunde","Ja, sonst gibt es Ärger"],c:0,why:"Abends hast du Freizeit. Aufgaben kommen mit genug Zeit."},
-{q:"Wann ist eine Aufgabe wirklich bei der Lehrkraft angekommen?",a:["Wenn ich auf „Abgeben“ getippt habe","Wenn ich die Datei angehängt habe","Wenn ich die Aufgabe geöffnet habe"],c:0,why:"Erst mit „Abgeben“ ist die Aufgabe eingereicht."}
+{q:"Was ist ein Team in unserer Schule?",a:["Ein Fach in deiner Klasse, z. B. „5b Mathe“", "Alle Kinder des 5. Jahrgangs zusammen", "Ein Chat mit einer einzelnen Lehrkraft", "Ein Ordner in OneDrive"],c:0,why:"Jedes Fach deiner Klasse hat ein eigenes Team."},
+{q:"Deine Lehrerin stellt im Kanal eine Frage. Wie antwortest du?",a:["Mit „Antworten“ direkt unter ihrem Beitrag", "Mit einem neuen Beitrag ganz unten im Kanal", "In einem privaten Chat an die Lehrerin", "Mit einer Mail an die Lehrerin"],c:0,why:"So bleiben Frage und Antworten zusammen."},
+{q:"Wo findest du Arbeitsaufträge, die du abgeben musst?",a:["Bei „Aufgaben“", "Im Kanal „Allgemein“ unter „Dateien“", "Im Kalender", "Im Kursnotizbuch in der Inhaltsbibliothek"],c:0,why:"Aufträge mit Abgabe stehen bei „Aufgaben“."},
+{q:"Was bedeutet die Glocke „Aktivität“?",a:["Dort siehst du Neuigkeiten, Antworten und neue Aufgaben", "Dort stellst du ein, wann Teams klingelt", "Dort siehst du nur die Chats", "Dort findest du deine Noten"],c:0,why:"Die Aktivität zeigt dir alles Neue."},
+{q:"Jemand schreibt etwas Gemeines über dich in Teams. Was tust du?",a:["Screenshot machen und es einer Lehrkraft zeigen", "Den Beitrag sofort löschen", "Im Kanal schreiben, dass das gemein war", "Die Person im Chat zur Rede stellen"],c:0,why:"Hol dir Hilfe. Lehrkräfte können Beiträge sehen und eingreifen."},
+{q:"Darfst du ein Foto deiner Mitschülerin im Team posten?",a:["Nein, keine Fotos von anderen", "Ja, wenn sie es erlaubt", "Ja, wenn nur ihr Rücken zu sehen ist", "Ja, im Kanal „Allgemein“"],c:0,why:"Fotos von anderen werden nicht gepostet."},
+{q:"Du willst keinen neuen Beitrag in deinem Klassen-Team verpassen. Was stellst du ein?",a:["Die Kanalbenachrichtigungen (Glocke) auf „Alle Aktivitäten“", "Die Listenansicht unter „Chats und Kanäle“", "Den Kanal ausblenden", "„Nicht stören“ im Kontrollzentrum"],c:0,why:"Mit eingeschalteter Kanal-Glocke bekommst du eine Mitteilung, wenn ein neuer Beitrag kommt."},
+{q:"Es ist 21 Uhr. Musst du in Teams nachsehen, ob etwas Neues da ist?",a:["Nein, abends ist Ruhe", "Ja, aber nur im Klassen-Team", "Ja, wenn morgen Mathe ist", "Ja, die Glocke muss immer leer sein"],c:0,why:"Abends hast du Freizeit. Aufgaben kommen mit genug Zeit."},
+{q:"Wann ist eine Aufgabe wirklich bei der Lehrkraft angekommen?",a:["Wenn ich auf „Abgeben“ getippt habe", "Wenn ich die Datei angehängt habe", "Wenn ich die Aufgabe geöffnet habe", "Wenn die Lehrkraft eine Mitteilung bekommt, dass ich sie gelesen habe"],c:0,why:"Erst mit „Abgeben“ ist die Aufgabe eingereicht."}
 ]}};</script>
 <script src="assets/app.js"></script>
 </body>
