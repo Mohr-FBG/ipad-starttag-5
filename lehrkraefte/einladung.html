@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Einladungs-Generator – iPad-Starttag</title>
+<meta name="claude:search" content="Interaktive Lernseite für den iPad-Einführungstag einer fünften Klasse. Kinder arbeiten sieben Missionen zu iPad-Bedienung, Gesten, Outlook, Teams, OneNote und OneDrive durch, mit Gesten-Trainer, Quiz, Abzeichen und iPad-Führerschein. Bunte Missionskarten, Handreichung und Laufzettel für Lehrkräfte.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="../assets/icon.png"><link rel="icon" href="../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css"><meta name="robots" content="noindex">
+<style>:root{--c:#33415c;--c2:#eef1f6}</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<div class="bar noprint"><a class="home" href="index.html">← Lehrkräfte-Übersicht</a></div>
+<div class="hero"><div class="icon">✉️</div><div><h1>Einladungs-Generator</h1><p>Einladung zum iPad-Starttag erstellen</p></div></div>
+</div></header>
+<main class="wrap">
+
+<div class="card goal"><h3>So geht’s</h3><p>Angaben eintragen, der Text unten passt sich sofort an. Dann kopieren und als Mail (an Eltern und Kinder) oder als Teams-Beitrag verschicken.</p></div>
+<div class="card">
+<div class="grid">
+<label>Klasse<br><input class="name" id="e-klasse" placeholder="z. B. 5a"></label>
+<label>Datum des Starttags<br><input class="name" id="e-datum" placeholder="z. B. Montag, 1. Februar 2027"></label>
+<label>Beginn<br><input class="name" id="e-start" placeholder="z. B. 8:00 Uhr"></label>
+<label>Ende<br><input class="name" id="e-ende" placeholder="z. B. 13:00 Uhr"></label>
+<label>Klassenleitungen<br><input class="name" id="e-kl" placeholder="z. B. Frau Muster und Herr Beispiel"></label>
+<label>Startseite<br><input class="name" id="e-url" value="https://mohr-fbg.github.io/ipad-starttag-5/"></label>
+</div></div>
+<h2>Betreff</h2>
+<div class="card"><p id="e-subj" style="font-weight:700;margin:0"></p></div>
+<h2>Text</h2>
+<div class="card"><pre id="e-text" style="white-space:pre-wrap;font:inherit;margin:0"></pre></div>
+<p><button class="btn" id="e-copy">📋 Text kopieren</button> <button class="btn ghost" id="e-copys">Betreff kopieren</button> <span id="e-ok" style="font-weight:700;color:var(--ok)"></span></p>
+<script>
+document.addEventListener("DOMContentLoaded",()=>{
+const $=i=>document.getElementById(i), ids=["klasse","datum","start","ende","kl","url"], K="ipadStarttag.einladung";
+try{const d=JSON.parse(localStorage.getItem(K)||"{}");ids.forEach(i=>{if(d[i])$("e-"+i).value=d[i]})}catch(e){}
+function v(i,f){const x=$("e-"+i).value.trim();return x||f}
+function draw(){
+ const k=v("klasse","[Klasse]"),d=v("datum","[Datum]");
+ $("e-subj").textContent="iPad-Starttag der Klasse "+k+" am "+d;
+ $("e-text").textContent=
+"Liebe Eltern, liebe Schülerinnen und Schüler der Klasse "+k+",\n\n"+
+"am "+d+" findet von "+v("start","[Beginn]")+" bis "+v("ende","[Ende]")+" unser iPad-Starttag statt. An diesem Tag lernt ihr mit euren Klassenleitungen das iPad und die Schul-Apps Outlook, Teams, OneNote und OneDrive kennen. Fachunterricht findet an diesem Tag nicht statt.\n\n"+
+"!!! WICHTIG: Bringt unbedingt euer MAILPASSWORT mit (aufgeschrieben im Logbuch). Ohne dieses Passwort könnt ihr euch in Outlook, Teams, OneNote und OneDrive nicht anmelden. !!!\n\n"+
+"Bitte mitbringen:\n"+
+"- das iPad, vollständig geladen und in der Schutzhülle\n"+
+"- den Stift (falls vorhanden), ebenfalls geladen\n"+
+"- den Code zum Entsperren des iPads\n"+
+"- das Logbuch mit dem Mailpasswort\n\n"+
+"Wer an diesem Tag fehlt, findet alle Aufgaben hier: "+v("url","[Adresse]")+"\n\n"+
+"Wir freuen uns auf euch!\n\n"+
+"Viele Grüße\n"+v("kl","[Klassenleitungen]");
+ try{const d={};ids.forEach(i=>d[i]=$("e-"+i).value);localStorage.setItem(K,JSON.stringify(d))}catch(e){}
+}
+ids.forEach(i=>$("e-"+i).addEventListener("input",draw));draw();
+async function cp(t){try{await navigator.clipboard.writeText(t);$("e-ok").textContent="✅ Kopiert";}catch(e){$("e-ok").textContent="Kopieren nicht möglich, bitte Text markieren.";}setTimeout(()=>$("e-ok").textContent="",2500)}
+$("e-copy").onclick=()=>cp($("e-text").textContent);$("e-copys").onclick=()=>cp($("e-subj").textContent);
+});
+</script>
+
+</main>
+<footer class="wrap"><img src="../assets/logo.png" alt="FBG Schwerte">iPad-Starttag Klasse 5 · Friedrich-Bährens-Gymnasium Schwerte</footer>
+<script src="../assets/config.js"></script>
+
+<script src="../assets/app.js"></script>
+</body>
+</html>
